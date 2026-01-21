@@ -1,0 +1,11 @@
+This project is a Student Management System (SMS) developed in Java, designed to manage core academic entities such as students and teachers while providing basic authentication and database connectivity. The system follows an object-oriented design approach, ensuring clear separation of concerns, reusability, and scalability.
+
+At the foundation of the project is the Person class, which represents shared attributes such as name, email, and identification details. This class is extended by Student and Teacher, allowing each role to inherit common properties while introducing role-specific behaviors. This design demonstrates effective use of inheritance and polymorphism in Java.
+
+The StudentManager class is responsible for handling student-related operations, such as adding, viewing, updating, and managing student records. Similarly, teacher-related functionality is supported through the Teacher class, enabling the system to represent and manage teaching staff as part of the academic environment. This structure makes it easy to extend the system in the future with additional management features.
+
+Authentication is handled by the AuthService class, which provides a centralized mechanism for user login and access control. This ensures that only authorized users can interact with the system, improving overall security and reliability.
+
+Database interaction is managed through the DBConnection class, which encapsulates the logic for establishing and maintaining connections with the database. This abstraction simplifies data persistence and allows the rest of the application to remain independent of low-level database details.
+
+The Main class serves as the entry point of the application, coordinating user interaction and system flow. Overall, this project demonstrates a well-structured, modular Student Management System that can be easily expanded with features such as reporting, course management, and advanced role-based access control.
